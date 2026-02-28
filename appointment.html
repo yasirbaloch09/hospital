@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointments - Health Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="container">
+        <div class="logo">HEALTH PORTAL</div>
+        <nav class="main-nav">
+            <a href="./index.html">Home</a>
+            <a href="appointments.html" class="active">Appointments</a>
+            <a href="./Services.html">Services</a>
+            <a href="./contact.html">Contact</a>
+            <a href="./login.html">Login</a>
+        </nav>
+        
+    </div>
+</header>
+
+<!-- PAGE TITLE -->
+<section class="hero">
+    <div class="container">
+        <h1>Manage Your Appointments</h1>
+        <p>Book, reschedule, or review your upcoming visits.</p>
+    </div>
+</section>
+
+<!-- BOOK APPOINTMENT -->
+<section class="appointment-section">
+    <div class="container appointment-grid">
+
+        <div class="form-card">
+            <h2>Book New Appointment</h2>
+            <form>
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Department</label>
+                <select>
+                    <option>General Medicine</option>
+                    <option>Cardiology</option>
+                    <option>Dermatology</option>
+                    <option>Pediatrics</option>
+                </select>
+
+                <label>Date</label>
+                <input type="date" required>
+
+                <label>Time</label>
+                <input type="time" required>
+
+                <button type="submit" class="btn primary">Schedule Appointment</button>
+            </form>
+        </div>
+
+        <!-- UPCOMING APPOINTMENTS -->
+        <div class="appointments-card">
+            <h2>Upcoming Appointments</h2>
+
+            <div class="appointment-item">
+                <h4>Dr. Ahmed Khan</h4>
+                <p>Cardiology</p>
+                <span>March 10, 2026 - 10:30 AM</span>
+            </div>
+
+            <div class="appointment-item">
+                <h4>Dr. Sarah Malik</h4>
+                <p>Dermatology</p>
+                <span>March 15, 2026 - 02:00 PM</span>
+            </div>
+
+            <div class="appointment-item">
+                <h4>Dr. Ali Raza</h4>
+                <p>Pediatrician</p>
+                <span>March 20, 2026 - 11:00 AM</span>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>&copy; 2026 Health Portal. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
